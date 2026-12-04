@@ -3,28 +3,28 @@
   "shop": "Lumara Home",
   "domain": "lumarahome.com.au",
   "currency": "AUD",
-  "generated_at_utc": "2026-12-04T12:49:33Z",
-  "generated_at_local": "Fri 4 Dec 2026, 11:49pm AEST",
-  "today": "2026-12-04",
+  "generated_at_utc": "2026-12-04T13:09:42Z",
+  "generated_at_local": "Sat 5 Dec 2026, 12:09am AEST",
+  "today": "2026-12-05",
   "sources": {
    "shopify": {
     "ok": true,
-    "fetched_at": "2026-12-04T12:49:33Z"
+    "fetched_at": "2026-12-04T13:09:42Z"
    },
    "meta": {
     "ok": true,
-    "fetched_at": "2026-12-04T12:49:33Z"
+    "fetched_at": "2026-12-04T13:09:42Z"
    },
    "klaviyo": {
     "ok": true,
-    "fetched_at": "2026-12-04T12:49:33Z"
+    "fetched_at": "2026-12-04T13:09:42Z"
    }
   }
  },
  "alerts": [
   {
    "level": "critical",
-   "title": "No orders for 24 days",
+   "title": "No orders for 25 days",
    "body": "Last order was #1094 on 10 Nov. Ads have spent $0 since the last attributed purchase."
   },
   {
@@ -67,7 +67,7 @@
   ],
   "abandoned_checkouts": 0,
   "customers_total": 126,
-  "days_since_order": 24,
+  "days_since_order": 25,
   "last_order": {
    "name": "#1094",
    "when": "10 nov, 7:49pm",
@@ -75,12 +75,6 @@
    "customer": "Kerrie Fellowes"
   },
   "daily": [
-   {
-    "date": "2026-11-05",
-    "label": "5 Nov",
-    "orders": 0,
-    "revenue": 0.0
-   },
    {
     "date": "2026-11-06",
     "label": "6 Nov",
@@ -254,6 +248,12 @@
     "label": "4 Dec",
     "orders": 0,
     "revenue": 0.0
+   },
+   {
+    "date": "2026-12-05",
+    "label": "5 Dec",
+    "orders": 0,
+    "revenue": 0.0
    }
   ],
   "recent": [
@@ -322,8 +322,8 @@
   "dry_spend": 0.0,
   "series": [
    {
-    "date": "2026-12-04",
-    "label": "4 Dec",
+    "date": "2026-12-05",
+    "label": "5 Dec",
     "spend": 0.0,
     "revenue": 0.0,
     "purchases": 0,
