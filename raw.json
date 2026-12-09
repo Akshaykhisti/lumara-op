@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-09T06:49:14Z",
+ "generated_at_utc": "2026-12-09T13:04:15Z",
  "shop": {
   "name": "Lumara Home",
   "domain": "lumarahome.com.au",
@@ -9,15 +9,15 @@
  "sources": {
   "shopify": {
    "ok": true,
-   "fetched_at": "2026-12-09T06:49:14Z"
+   "fetched_at": "2026-12-09T13:04:15Z"
   },
   "meta": {
    "ok": true,
-   "fetched_at": "2026-12-09T06:49:14Z"
+   "fetched_at": "2026-12-09T13:04:15Z"
   },
   "klaviyo": {
    "ok": true,
-   "fetched_at": "2026-12-09T06:49:14Z"
+   "fetched_at": "2026-12-09T13:04:15Z"
   }
  },
  "orders": [
@@ -68,14 +68,7 @@
    ]
   }
  ],
- "unfulfilled_paid": [
-  {
-   "name": "#1091",
-   "createdAt": "2026-10-10T09:24:23Z",
-   "total": 0.0,
-   "customer": "arlie mccubbin"
-  }
- ],
+ "unfulfilled_paid": [],
  "customers_total": 127,
  "abandoned_checkouts_recent": 0,
  "inventory": [
@@ -2332,7 +2325,7 @@
  ],
  "ads_daily": [
   {
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "spend": 0.0,
    "impressions": 0,
    "clicks": 0,
@@ -2343,7 +2336,7 @@
   }
  ],
  "ads_today": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "spend": 0.0,
   "impressions": 0,
   "clicks": 0,
