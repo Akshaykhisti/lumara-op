@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-10T09:23:18Z",
+ "generated_at_utc": "2026-12-10T19:24:20Z",
  "shop": {
   "name": "Lumara Home",
   "domain": "lumarahome.com.au",
@@ -9,15 +9,15 @@
  "sources": {
   "shopify": {
    "ok": true,
-   "fetched_at": "2026-12-10T09:23:18Z"
+   "fetched_at": "2026-12-10T19:24:20Z"
   },
   "meta": {
    "ok": true,
-   "fetched_at": "2026-12-10T09:23:18Z"
+   "fetched_at": "2026-12-10T19:24:20Z"
   },
   "klaviyo": {
    "ok": true,
-   "fetched_at": "2026-12-10T09:23:18Z"
+   "fetched_at": "2026-12-10T19:24:20Z"
   }
  },
  "orders": [
@@ -52,25 +52,11 @@
      "quantity": 1
     }
    ]
-  },
-  {
-   "name": "#1094",
-   "createdAt": "2026-11-10T08:49:38Z",
-   "financial": "PAID",
-   "fulfillment": "FULFILLED",
-   "total": 244.05,
-   "customer": "Kerrie Fellowes",
-   "items": [
-    {
-     "title": "Lumara Spice Table Lamp \u2014 Caramel Ribbed Ceramic with Linen Shade",
-     "quantity": 1
-    }
-   ]
   }
  ],
  "unfulfilled_paid": [],
  "customers_total": 127,
- "abandoned_checkouts_recent": 0,
+ "abandoned_checkouts_recent": 2,
  "inventory": [
   {
    "title": "Lumara Cayman Rattan Table Lamp \u2014 Coastal Natural Style",
@@ -2325,7 +2311,7 @@
  ],
  "ads_daily": [
   {
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "spend": 0.0,
    "impressions": 0,
    "clicks": 0,
@@ -2336,7 +2322,7 @@
   }
  ],
  "ads_today": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "spend": 0.0,
   "impressions": 0,
   "clicks": 0,

@@ -3,30 +3,25 @@
   "shop": "Lumara Home",
   "domain": "lumarahome.com.au",
   "currency": "AUD",
-  "generated_at_utc": "2026-12-10T09:23:18Z",
-  "generated_at_local": "Thu 10 Dec 2026, 8:23pm AEST",
-  "today": "2026-12-10",
+  "generated_at_utc": "2026-12-10T19:24:20Z",
+  "generated_at_local": "Fri 11 Dec 2026, 6:24am AEST",
+  "today": "2026-12-11",
   "sources": {
    "shopify": {
     "ok": true,
-    "fetched_at": "2026-12-10T09:23:18Z"
+    "fetched_at": "2026-12-10T19:24:20Z"
    },
    "meta": {
     "ok": true,
-    "fetched_at": "2026-12-10T09:23:18Z"
+    "fetched_at": "2026-12-10T19:24:20Z"
    },
    "klaviyo": {
     "ok": true,
-    "fetched_at": "2026-12-10T09:23:18Z"
+    "fetched_at": "2026-12-10T19:24:20Z"
    }
   }
  },
  "alerts": [
-  {
-   "level": "critical",
-   "title": "No orders for 30 days",
-   "body": "Last order was #1094 on 10 Nov. Ads have spent $0 since the last attributed purchase."
-  },
   {
    "level": "warning",
    "title": "7 product(s) at 3 units or fewer",
@@ -53,22 +48,11 @@
   "wow_pct": null,
   "pending_fulfilment": 0,
   "pending_orders": [],
-  "abandoned_checkouts": 0,
+  "abandoned_checkouts": 2,
   "customers_total": 127,
-  "days_since_order": 30,
-  "last_order": {
-   "name": "#1094",
-   "when": "10 nov, 7:49pm",
-   "total": 244.05,
-   "customer": "Kerrie Fellowes"
-  },
+  "days_since_order": null,
+  "last_order": null,
   "daily": [
-   {
-    "date": "2026-11-11",
-    "label": "11 Nov",
-    "orders": 0,
-    "revenue": 0.0
-   },
    {
     "date": "2026-11-12",
     "label": "12 Nov",
@@ -242,6 +226,12 @@
     "label": "10 Dec",
     "orders": 0,
     "revenue": 0.0
+   },
+   {
+    "date": "2026-12-11",
+    "label": "11 Dec",
+    "orders": 0,
+    "revenue": 0.0
    }
   ],
   "recent": [
@@ -262,15 +252,6 @@
     "fulfillment": "UNFULFILLED",
     "financial": "REFUNDED",
     "items": "Lumara Casa Table Lamp \u2014 Classic Ceramic Charm, Lumara Urn Candle Holder Set of 3 \u2014 Ceramic Neutral"
-   },
-   {
-    "name": "#1094",
-    "when": "10 nov, 7:49pm",
-    "total": 244.05,
-    "customer": "Kerrie Fellowes",
-    "fulfillment": "FULFILLED",
-    "financial": "PAID",
-    "items": "Lumara Spice Table Lamp \u2014 Caramel Ribbed Ceramic with Linen Shade"
    }
   ],
   "top_sellers": []
@@ -305,8 +286,8 @@
   "dry_spend": 0.0,
   "series": [
    {
-    "date": "2026-12-10",
-    "label": "10 Dec",
+    "date": "2026-12-11",
+    "label": "11 Dec",
     "spend": 0.0,
     "revenue": 0.0,
     "purchases": 0,
