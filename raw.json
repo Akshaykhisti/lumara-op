@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-14T04:20:44Z",
+ "generated_at_utc": "2026-12-14T10:35:10Z",
  "shop": {
   "name": "Lumara Home",
   "domain": "lumarahome.com.au",
@@ -9,16 +9,15 @@
  "sources": {
   "shopify": {
    "ok": true,
-   "fetched_at": "2026-12-14T04:20:44Z"
+   "fetched_at": "2026-12-14T10:35:10Z"
   },
   "meta": {
-   "ok": false,
-   "error": "HTTP 400: {\"error\":{\"message\":\"Service temporarily unavailable\",\"code\":2,\"type\":\"OAuthException\",\"error_subcode\":1504043,\"is_transient\":false,\"error_user_msg\":\"Your request encountered an intermittent",
-   "fetched_at": "2026-12-14T04:00:35Z"
+   "ok": true,
+   "fetched_at": "2026-12-14T10:35:10Z"
   },
   "klaviyo": {
    "ok": true,
-   "fetched_at": "2026-12-14T04:20:44Z"
+   "fetched_at": "2026-12-14T10:35:10Z"
   }
  },
  "orders": [
