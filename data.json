@@ -3,21 +3,21 @@
   "shop": "Lumara Home",
   "domain": "lumarahome.com.au",
   "currency": "AUD",
-  "generated_at_utc": "2026-12-17T12:50:19Z",
-  "generated_at_local": "Thu 17 Dec 2026, 11:50pm AEST",
-  "today": "2026-12-17",
+  "generated_at_utc": "2026-12-17T13:10:27Z",
+  "generated_at_local": "Fri 18 Dec 2026, 12:10am AEST",
+  "today": "2026-12-18",
   "sources": {
    "shopify": {
     "ok": true,
-    "fetched_at": "2026-12-17T12:50:19Z"
+    "fetched_at": "2026-12-17T13:10:27Z"
    },
    "meta": {
     "ok": true,
-    "fetched_at": "2026-12-17T12:50:19Z"
+    "fetched_at": "2026-12-17T13:10:27Z"
    },
    "klaviyo": {
     "ok": true,
-    "fetched_at": "2026-12-17T12:50:19Z"
+    "fetched_at": "2026-12-17T13:10:27Z"
    }
   }
  },
@@ -26,6 +26,11 @@
    "level": "serious",
    "title": "1 paid order(s) awaiting fulfilment",
    "body": "#1097"
+  },
+  {
+   "level": "warning",
+   "title": "No orders for 2 days",
+   "body": "Last order was #1097 on 16 Dec. Ads have spent $0 since the last attributed purchase."
   },
   {
    "level": "warning",
@@ -60,9 +65,9 @@
     "customer": "Moss"
    }
   ],
-  "abandoned_checkouts": 3,
+  "abandoned_checkouts": 1,
   "customers_total": 130,
-  "days_since_order": 1,
+  "days_since_order": 2,
   "last_order": {
    "name": "#1097",
    "when": "16 dec, 9:49am",
@@ -70,12 +75,6 @@
    "customer": "Moss"
   },
   "daily": [
-   {
-    "date": "2026-11-18",
-    "label": "18 Nov",
-    "orders": 0,
-    "revenue": 0.0
-   },
    {
     "date": "2026-11-19",
     "label": "19 Nov",
@@ -249,6 +248,12 @@
     "label": "17 Dec",
     "orders": 0,
     "revenue": 0.0
+   },
+   {
+    "date": "2026-12-18",
+    "label": "18 Dec",
+    "orders": 0,
+    "revenue": 0.0
    }
   ],
   "recent": [
@@ -317,8 +322,8 @@
   "dry_spend": 0.0,
   "series": [
    {
-    "date": "2026-12-17",
-    "label": "17 Dec",
+    "date": "2026-12-18",
+    "label": "18 Dec",
     "spend": 0.0,
     "revenue": 0.0,
     "purchases": 0,
