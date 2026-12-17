@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-17T02:49:46Z",
+ "generated_at_utc": "2026-12-17T03:09:55Z",
  "shop": {
   "name": "Lumara Home",
   "domain": "lumarahome.com.au",
@@ -9,15 +9,15 @@
  "sources": {
   "shopify": {
    "ok": true,
-   "fetched_at": "2026-12-17T02:49:46Z"
+   "fetched_at": "2026-12-17T03:09:55Z"
   },
   "meta": {
    "ok": true,
-   "fetched_at": "2026-12-17T02:49:46Z"
+   "fetched_at": "2026-12-17T03:09:55Z"
   },
   "klaviyo": {
    "ok": true,
-   "fetched_at": "2026-12-17T02:49:46Z"
+   "fetched_at": "2026-12-17T03:09:55Z"
   }
  },
  "orders": [
@@ -26,7 +26,7 @@
    "createdAt": "2026-12-15T22:49:34Z",
    "financial": "PAID",
    "fulfillment": "UNFULFILLED",
-   "total": 253.95,
+   "total": 0.0,
    "customer": "Moss",
    "items": [
     {
@@ -72,7 +72,7 @@
   {
    "name": "#1097",
    "createdAt": "2026-12-15T22:49:34Z",
-   "total": 253.95,
+   "total": 0.0,
    "customer": "Moss"
   }
  ],
@@ -667,7 +667,7 @@
   {
    "title": "Lumara Chike Table Lamp \u2014 Sculptural Ceramic Statement",
    "sku": "YR7399-1",
-   "qty": 8,
+   "qty": 9,
    "price": 259.99,
    "status": "ACTIVE",
    "tracked": true,

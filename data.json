@@ -3,21 +3,21 @@
   "shop": "Lumara Home",
   "domain": "lumarahome.com.au",
   "currency": "AUD",
-  "generated_at_utc": "2026-12-17T02:49:46Z",
-  "generated_at_local": "Thu 17 Dec 2026, 1:49pm AEST",
+  "generated_at_utc": "2026-12-17T03:09:55Z",
+  "generated_at_local": "Thu 17 Dec 2026, 2:09pm AEST",
   "today": "2026-12-17",
   "sources": {
    "shopify": {
     "ok": true,
-    "fetched_at": "2026-12-17T02:49:46Z"
+    "fetched_at": "2026-12-17T03:09:55Z"
    },
    "meta": {
     "ok": true,
-    "fetched_at": "2026-12-17T02:49:46Z"
+    "fetched_at": "2026-12-17T03:09:55Z"
    },
    "klaviyo": {
     "ok": true,
-    "fetched_at": "2026-12-17T02:49:46Z"
+    "fetched_at": "2026-12-17T03:09:55Z"
    }
   }
  },
@@ -41,13 +41,13 @@
   },
   "d7": {
    "orders": 1,
-   "revenue": 253.95,
-   "aov": 253.95
+   "revenue": 0.0,
+   "aov": 0.0
   },
   "d30": {
    "orders": 1,
-   "revenue": 253.95,
-   "aov": 253.95
+   "revenue": 0.0,
+   "aov": 0.0
   },
   "prev7_revenue": 0.0,
   "wow_pct": null,
@@ -56,7 +56,7 @@
    {
     "name": "#1097",
     "createdAt": "2026-12-15T22:49:34Z",
-    "total": 253.95,
+    "total": 0.0,
     "customer": "Moss"
    }
   ],
@@ -66,7 +66,7 @@
   "last_order": {
    "name": "#1097",
    "when": "16 dec, 9:49am",
-   "total": 253.95,
+   "total": 0.0,
    "customer": "Moss"
   },
   "daily": [
@@ -242,7 +242,7 @@
     "date": "2026-12-16",
     "label": "16 Dec",
     "orders": 1,
-    "revenue": 253.95
+    "revenue": 0.0
    },
    {
     "date": "2026-12-17",
@@ -255,7 +255,7 @@
    {
     "name": "#1097",
     "when": "16 dec, 9:49am",
-    "total": 253.95,
+    "total": 0.0,
     "customer": "Moss",
     "fulfillment": "UNFULFILLED",
     "financial": "PAID",
@@ -473,7 +473,7 @@
   "watch": 3,
   "healthy": 32,
   "untracked": 17,
-  "stock_value": 42567.48,
+  "stock_value": 42827.47,
   "oos_list": [
    {
     "title": "Lumara Fossil Table Lamp \u2014 Organic Textured Ceramic",
