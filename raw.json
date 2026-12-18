@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-18T02:48:30Z",
+ "generated_at_utc": "2026-12-18T03:08:39Z",
  "shop": {
   "name": "Lumara Home",
   "domain": "lumarahome.com.au",
@@ -9,22 +9,22 @@
  "sources": {
   "shopify": {
    "ok": true,
-   "fetched_at": "2026-12-18T02:48:30Z"
+   "fetched_at": "2026-12-18T03:08:39Z"
   },
   "meta": {
    "ok": true,
-   "fetched_at": "2026-12-18T02:48:30Z"
+   "fetched_at": "2026-12-18T03:08:39Z"
   },
   "klaviyo": {
    "ok": true,
-   "fetched_at": "2026-12-18T02:48:30Z"
+   "fetched_at": "2026-12-18T03:08:39Z"
   }
  },
  "orders": [
   {
    "name": "#1097",
    "createdAt": "2026-12-15T22:49:34Z",
-   "financial": "PAID",
+   "financial": "REFUNDED",
    "fulfillment": "UNFULFILLED",
    "total": 0.0,
    "customer": "Moss",
@@ -68,14 +68,7 @@
    ]
   }
  ],
- "unfulfilled_paid": [
-  {
-   "name": "#1097",
-   "createdAt": "2026-12-15T22:49:34Z",
-   "total": 0.0,
-   "customer": "Moss"
-  }
- ],
+ "unfulfilled_paid": [],
  "customers_total": 130,
  "abandoned_checkouts_recent": 1,
  "inventory": [

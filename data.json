@@ -3,35 +3,25 @@
   "shop": "Lumara Home",
   "domain": "lumarahome.com.au",
   "currency": "AUD",
-  "generated_at_utc": "2026-12-18T02:48:30Z",
-  "generated_at_local": "Fri 18 Dec 2026, 1:48pm AEST",
+  "generated_at_utc": "2026-12-18T03:08:39Z",
+  "generated_at_local": "Fri 18 Dec 2026, 2:08pm AEST",
   "today": "2026-12-18",
   "sources": {
    "shopify": {
     "ok": true,
-    "fetched_at": "2026-12-18T02:48:30Z"
+    "fetched_at": "2026-12-18T03:08:39Z"
    },
    "meta": {
     "ok": true,
-    "fetched_at": "2026-12-18T02:48:30Z"
+    "fetched_at": "2026-12-18T03:08:39Z"
    },
    "klaviyo": {
     "ok": true,
-    "fetched_at": "2026-12-18T02:48:30Z"
+    "fetched_at": "2026-12-18T03:08:39Z"
    }
   }
  },
  "alerts": [
-  {
-   "level": "serious",
-   "title": "1 paid order(s) awaiting fulfilment",
-   "body": "#1097"
-  },
-  {
-   "level": "warning",
-   "title": "No orders for 2 days",
-   "body": "Last order was #1097 on 16 Dec. Ads have spent $0 since the last attributed purchase."
-  },
   {
    "level": "warning",
    "title": "7 product(s) at 3 units or fewer",
@@ -45,35 +35,23 @@
    "aov": 0.0
   },
   "d7": {
-   "orders": 1,
+   "orders": 0,
    "revenue": 0.0,
    "aov": 0.0
   },
   "d30": {
-   "orders": 1,
+   "orders": 0,
    "revenue": 0.0,
    "aov": 0.0
   },
   "prev7_revenue": 0.0,
   "wow_pct": null,
-  "pending_fulfilment": 1,
-  "pending_orders": [
-   {
-    "name": "#1097",
-    "createdAt": "2026-12-15T22:49:34Z",
-    "total": 0.0,
-    "customer": "Moss"
-   }
-  ],
+  "pending_fulfilment": 0,
+  "pending_orders": [],
   "abandoned_checkouts": 1,
   "customers_total": 130,
-  "days_since_order": 2,
-  "last_order": {
-   "name": "#1097",
-   "when": "16 dec, 9:49am",
-   "total": 0.0,
-   "customer": "Moss"
-  },
+  "days_since_order": null,
+  "last_order": null,
   "daily": [
    {
     "date": "2026-11-19",
@@ -240,7 +218,7 @@
    {
     "date": "2026-12-16",
     "label": "16 Dec",
-    "orders": 1,
+    "orders": 0,
     "revenue": 0.0
    },
    {
@@ -263,7 +241,7 @@
     "total": 0.0,
     "customer": "Moss",
     "fulfillment": "UNFULFILLED",
-    "financial": "PAID",
+    "financial": "REFUNDED",
     "items": "Lumara Chike Table Lamp \u2014 Sculptural Ceramic Statement"
    },
    {
@@ -285,12 +263,7 @@
     "items": "Lumara Casa Table Lamp \u2014 Classic Ceramic Charm, Lumara Urn Candle Holder Set of 3 \u2014 Ceramic Neutral"
    }
   ],
-  "top_sellers": [
-   {
-    "title": "Lumara Chike Table Lamp \u2014 Sculptural Ceramic Statement",
-    "units": 1
-   }
-  ]
+  "top_sellers": []
  },
  "ads": {
   "today": {
