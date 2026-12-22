@@ -3,21 +3,21 @@
   "shop": "Lumara Home",
   "domain": "lumarahome.com.au",
   "currency": "AUD",
-  "generated_at_utc": "2026-12-22T12:58:41Z",
-  "generated_at_local": "Tue 22 Dec 2026, 11:58pm AEST",
-  "today": "2026-12-22",
+  "generated_at_utc": "2026-12-22T13:18:51Z",
+  "generated_at_local": "Wed 23 Dec 2026, 12:18am AEST",
+  "today": "2026-12-23",
   "sources": {
    "shopify": {
     "ok": true,
-    "fetched_at": "2026-12-22T12:58:41Z"
+    "fetched_at": "2026-12-22T13:18:51Z"
    },
    "meta": {
     "ok": true,
-    "fetched_at": "2026-12-22T12:58:41Z"
+    "fetched_at": "2026-12-22T13:18:51Z"
    },
    "klaviyo": {
     "ok": true,
-    "fetched_at": "2026-12-22T12:58:41Z"
+    "fetched_at": "2026-12-22T13:18:51Z"
    }
   }
  },
@@ -53,12 +53,6 @@
   "days_since_order": null,
   "last_order": null,
   "daily": [
-   {
-    "date": "2026-11-23",
-    "label": "23 Nov",
-    "orders": 0,
-    "revenue": 0.0
-   },
    {
     "date": "2026-11-24",
     "label": "24 Nov",
@@ -232,6 +226,12 @@
     "label": "22 Dec",
     "orders": 0,
     "revenue": 0.0
+   },
+   {
+    "date": "2026-12-23",
+    "label": "23 Dec",
+    "orders": 0,
+    "revenue": 0.0
    }
   ],
   "recent": [
@@ -252,15 +252,6 @@
     "fulfillment": "UNFULFILLED",
     "financial": "REFUNDED",
     "items": "Lumara Bedside Bundle \u2014 Flynn Lamp & Bud Vase"
-   },
-   {
-    "name": "#1095",
-    "when": "22 nov, 1:24pm",
-    "total": 0.0,
-    "customer": "April Foster",
-    "fulfillment": "UNFULFILLED",
-    "financial": "REFUNDED",
-    "items": "Lumara Casa Table Lamp \u2014 Classic Ceramic Charm, Lumara Urn Candle Holder Set of 3 \u2014 Ceramic Neutral"
    }
   ],
   "top_sellers": []
@@ -295,8 +286,8 @@
   "dry_spend": 0.0,
   "series": [
    {
-    "date": "2026-12-22",
-    "label": "22 Dec",
+    "date": "2026-12-23",
+    "label": "23 Dec",
     "spend": 0.0,
     "revenue": 0.0,
     "purchases": 0,
