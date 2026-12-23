@@ -3,21 +3,21 @@
   "shop": "Lumara Home",
   "domain": "lumarahome.com.au",
   "currency": "AUD",
-  "generated_at_utc": "2026-12-23T12:45:37Z",
-  "generated_at_local": "Wed 23 Dec 2026, 11:45pm AEST",
-  "today": "2026-12-23",
+  "generated_at_utc": "2026-12-23T14:59:09Z",
+  "generated_at_local": "Thu 24 Dec 2026, 1:59am AEST",
+  "today": "2026-12-24",
   "sources": {
    "shopify": {
     "ok": true,
-    "fetched_at": "2026-12-23T12:45:37Z"
+    "fetched_at": "2026-12-23T14:59:09Z"
    },
    "meta": {
     "ok": true,
-    "fetched_at": "2026-12-23T12:45:37Z"
+    "fetched_at": "2026-12-23T14:59:09Z"
    },
    "klaviyo": {
     "ok": true,
-    "fetched_at": "2026-12-23T12:45:37Z"
+    "fetched_at": "2026-12-23T14:59:09Z"
    }
   }
  },
@@ -53,12 +53,6 @@
   "days_since_order": null,
   "last_order": null,
   "daily": [
-   {
-    "date": "2026-11-24",
-    "label": "24 Nov",
-    "orders": 0,
-    "revenue": 0.0
-   },
    {
     "date": "2026-11-25",
     "label": "25 Nov",
@@ -232,6 +226,12 @@
     "label": "23 Dec",
     "orders": 0,
     "revenue": 0.0
+   },
+   {
+    "date": "2026-12-24",
+    "label": "24 Dec",
+    "orders": 0,
+    "revenue": 0.0
    }
   ],
   "recent": [
@@ -243,15 +243,6 @@
     "fulfillment": "UNFULFILLED",
     "financial": "REFUNDED",
     "items": "Lumara Chike Table Lamp \u2014 Sculptural Ceramic Statement"
-   },
-   {
-    "name": "#1096",
-    "when": "23 nov, 5:40pm",
-    "total": 0.0,
-    "customer": "April Foster",
-    "fulfillment": "UNFULFILLED",
-    "financial": "REFUNDED",
-    "items": "Lumara Bedside Bundle \u2014 Flynn Lamp & Bud Vase"
    }
   ],
   "top_sellers": []
@@ -286,8 +277,8 @@
   "dry_spend": 0.0,
   "series": [
    {
-    "date": "2026-12-23",
-    "label": "23 Dec",
+    "date": "2026-12-24",
+    "label": "24 Dec",
     "spend": 0.0,
     "revenue": 0.0,
     "purchases": 0,
