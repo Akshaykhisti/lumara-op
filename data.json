@@ -3,21 +3,21 @@
   "shop": "Lumara Home",
   "domain": "lumarahome.com.au",
   "currency": "AUD",
-  "generated_at_utc": "2026-12-24T12:35:07Z",
-  "generated_at_local": "Thu 24 Dec 2026, 11:35pm AEST",
-  "today": "2026-12-24",
+  "generated_at_utc": "2026-12-24T14:55:54Z",
+  "generated_at_local": "Fri 25 Dec 2026, 1:55am AEST",
+  "today": "2026-12-25",
   "sources": {
    "shopify": {
     "ok": true,
-    "fetched_at": "2026-12-24T12:35:07Z"
+    "fetched_at": "2026-12-24T14:55:54Z"
    },
    "meta": {
     "ok": true,
-    "fetched_at": "2026-12-24T12:35:07Z"
+    "fetched_at": "2026-12-24T14:55:54Z"
    },
    "klaviyo": {
     "ok": true,
-    "fetched_at": "2026-12-24T12:35:07Z"
+    "fetched_at": "2026-12-24T14:55:54Z"
    }
   }
  },
@@ -53,12 +53,6 @@
   "days_since_order": null,
   "last_order": null,
   "daily": [
-   {
-    "date": "2026-11-25",
-    "label": "25 Nov",
-    "orders": 0,
-    "revenue": 0.0
-   },
    {
     "date": "2026-11-26",
     "label": "26 Nov",
@@ -232,6 +226,12 @@
     "label": "24 Dec",
     "orders": 0,
     "revenue": 0.0
+   },
+   {
+    "date": "2026-12-25",
+    "label": "25 Dec",
+    "orders": 0,
+    "revenue": 0.0
    }
   ],
   "recent": [
@@ -277,8 +277,8 @@
   "dry_spend": 0.0,
   "series": [
    {
-    "date": "2026-12-24",
-    "label": "24 Dec",
+    "date": "2026-12-25",
+    "label": "25 Dec",
     "spend": 0.0,
     "revenue": 0.0,
     "purchases": 0,
