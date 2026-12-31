@@ -3,21 +3,21 @@
   "shop": "Lumara Home",
   "domain": "lumarahome.com.au",
   "currency": "AUD",
-  "generated_at_utc": "2026-12-31T12:58:44Z",
-  "generated_at_local": "Thu 31 Dec 2026, 11:58pm AEST",
-  "today": "2026-12-31",
+  "generated_at_utc": "2026-12-31T13:18:53Z",
+  "generated_at_local": "Fri 1 Jan 2027, 12:18am AEST",
+  "today": "2027-01-01",
   "sources": {
    "shopify": {
     "ok": true,
-    "fetched_at": "2026-12-31T12:58:44Z"
+    "fetched_at": "2026-12-31T13:18:53Z"
    },
    "meta": {
     "ok": true,
-    "fetched_at": "2026-12-31T12:58:44Z"
+    "fetched_at": "2026-12-31T13:18:53Z"
    },
    "klaviyo": {
     "ok": true,
-    "fetched_at": "2026-12-31T12:58:44Z"
+    "fetched_at": "2026-12-31T13:18:53Z"
    }
   }
  },
@@ -35,9 +35,9 @@
  ],
  "sales": {
   "today": {
-   "orders": 1,
-   "revenue": 253.95,
-   "aov": 253.95
+   "orders": 0,
+   "revenue": 0.0,
+   "aov": 0.0
   },
   "d7": {
    "orders": 1,
@@ -62,7 +62,7 @@
   ],
   "abandoned_checkouts": 0,
   "customers_total": 132,
-  "days_since_order": 0,
+  "days_since_order": 1,
   "last_order": {
    "name": "#1098",
    "when": "31 dec, 12:55pm",
@@ -70,12 +70,6 @@
    "customer": "Lisa Yates"
   },
   "daily": [
-   {
-    "date": "2026-12-02",
-    "label": "2 Dec",
-    "orders": 0,
-    "revenue": 0.0
-   },
    {
     "date": "2026-12-03",
     "label": "3 Dec",
@@ -249,6 +243,12 @@
     "label": "31 Dec",
     "orders": 1,
     "revenue": 253.95
+   },
+   {
+    "date": "2027-01-01",
+    "label": "1 Jan",
+    "orders": 0,
+    "revenue": 0.0
    }
   ],
   "recent": [
@@ -308,8 +308,8 @@
   "dry_spend": 0.0,
   "series": [
    {
-    "date": "2026-12-31",
-    "label": "31 Dec",
+    "date": "2027-01-01",
+    "label": "1 Jan",
     "spend": 0.0,
     "revenue": 0.0,
     "purchases": 0,
