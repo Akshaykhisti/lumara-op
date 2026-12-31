@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-31T01:50:50Z",
+ "generated_at_utc": "2026-12-31T02:10:59Z",
  "shop": {
   "name": "Lumara Home",
   "domain": "lumarahome.com.au",
@@ -9,18 +9,32 @@
  "sources": {
   "shopify": {
    "ok": true,
-   "fetched_at": "2026-12-31T01:50:50Z"
+   "fetched_at": "2026-12-31T02:10:59Z"
   },
   "meta": {
    "ok": true,
-   "fetched_at": "2026-12-31T01:50:50Z"
+   "fetched_at": "2026-12-31T02:10:59Z"
   },
   "klaviyo": {
    "ok": true,
-   "fetched_at": "2026-12-31T01:50:50Z"
+   "fetched_at": "2026-12-31T02:10:59Z"
   }
  },
  "orders": [
+  {
+   "name": "#1098",
+   "createdAt": "2026-12-31T01:55:27Z",
+   "financial": "PAID",
+   "fulfillment": "UNFULFILLED",
+   "total": 253.95,
+   "customer": "Lisa Yates",
+   "items": [
+    {
+     "title": "Lumara Chike Table Lamp \u2014 Sculptural Ceramic Statement",
+     "quantity": 1
+    }
+   ]
+  },
   {
    "name": "#1097",
    "createdAt": "2026-12-15T22:49:34Z",
@@ -36,8 +50,15 @@
    ]
   }
  ],
- "unfulfilled_paid": [],
- "customers_total": 131,
+ "unfulfilled_paid": [
+  {
+   "name": "#1098",
+   "createdAt": "2026-12-31T01:55:27Z",
+   "total": 253.95,
+   "customer": "Lisa Yates"
+  }
+ ],
+ "customers_total": 132,
  "abandoned_checkouts_recent": 0,
  "inventory": [
   {
@@ -628,7 +649,7 @@
   {
    "title": "Lumara Chike Table Lamp \u2014 Sculptural Ceramic Statement",
    "sku": "YR7399-1",
-   "qty": 9,
+   "qty": 8,
    "price": 259.99,
    "status": "ACTIVE",
    "tracked": true,
