@@ -3,21 +3,21 @@
   "shop": "Lumara Home",
   "domain": "lumarahome.com.au",
   "currency": "AUD",
-  "generated_at_utc": "2027-01-01T12:51:53Z",
-  "generated_at_local": "Fri 1 Jan 2027, 11:51pm AEST",
-  "today": "2027-01-01",
+  "generated_at_utc": "2027-01-01T13:12:02Z",
+  "generated_at_local": "Sat 2 Jan 2027, 12:12am AEST",
+  "today": "2027-01-02",
   "sources": {
    "shopify": {
     "ok": true,
-    "fetched_at": "2027-01-01T12:51:53Z"
+    "fetched_at": "2027-01-01T13:12:02Z"
    },
    "meta": {
     "ok": true,
-    "fetched_at": "2027-01-01T12:51:53Z"
+    "fetched_at": "2027-01-01T13:12:02Z"
    },
    "klaviyo": {
     "ok": true,
-    "fetched_at": "2027-01-01T12:51:53Z"
+    "fetched_at": "2027-01-01T13:12:02Z"
    }
   }
  },
@@ -26,6 +26,11 @@
    "level": "serious",
    "title": "1 paid order(s) awaiting fulfilment",
    "body": "#1098"
+  },
+  {
+   "level": "warning",
+   "title": "No orders for 2 days",
+   "body": "Last order was #1098 on 31 Dec. Ads have spent $0 since the last attributed purchase."
   },
   {
    "level": "warning",
@@ -62,7 +67,7 @@
   ],
   "abandoned_checkouts": 0,
   "customers_total": 132,
-  "days_since_order": 1,
+  "days_since_order": 2,
   "last_order": {
    "name": "#1098",
    "when": "31 dec, 12:55pm",
@@ -70,12 +75,6 @@
    "customer": "Lisa Yates"
   },
   "daily": [
-   {
-    "date": "2026-12-03",
-    "label": "3 Dec",
-    "orders": 0,
-    "revenue": 0.0
-   },
    {
     "date": "2026-12-04",
     "label": "4 Dec",
@@ -249,6 +248,12 @@
     "label": "1 Jan",
     "orders": 0,
     "revenue": 0.0
+   },
+   {
+    "date": "2027-01-02",
+    "label": "2 Jan",
+    "orders": 0,
+    "revenue": 0.0
    }
   ],
   "recent": [
@@ -308,8 +313,8 @@
   "dry_spend": 0.0,
   "series": [
    {
-    "date": "2027-01-01",
-    "label": "1 Jan",
+    "date": "2027-01-02",
+    "label": "2 Jan",
     "spend": 0.0,
     "revenue": 0.0,
     "purchases": 0,
